@@ -4,7 +4,7 @@ import type { Car } from "@/data/cars";
 const BASE_URL = "https://www.autolavce.com";
 const SITE_NAME = "Auto Lavce";
 const DEFAULT_DESCRIPTION =
-  "Auto Lavce – автосалон во Битола. Купете, изнајмете или земете автомобил на лизинг. Широк избор на половни и нови автомобили со гаранција. Авто сервис и откуп на возила.";
+  "Auto Lavce – автосалон во Битола. Купи, изнајми или земи автомобил на лизинг. Широк избор половни и нови возила со гаранција, сервис и откуп.";
 
 export function buildMeta(overrides?: Partial<Metadata>): Metadata {
   return {
