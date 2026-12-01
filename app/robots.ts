@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/", "/_next/"],
       },
     ],
-    sitemap: "https://autolavce.mk/sitemap.xml",
+    sitemap: "https://www.autolavce.com/sitemap.xml",
   };
 }

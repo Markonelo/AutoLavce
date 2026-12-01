@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { cars } from "@/data/cars";
 
-const BASE_URL = "https://autolavce.mk";
+const BASE_URL = "https://www.autolavce.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
