@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${car.title} – ${priceText}`,
     description: `Купи ${car.title}, ${car.fuel}, ${car.transmission}. ${priceText}. Auto Lavce автосалон Битола.`,
-    alternates: { canonical: `https://autolavce.mk/avtomobili/${car.slug}` },
+    alternates: { canonical: `https://www.autolavce.com/avtomobili/${car.slug}` },
   };
 }
 

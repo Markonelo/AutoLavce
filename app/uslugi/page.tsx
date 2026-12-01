@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Услуги – Перење, Хемиско Чистење и Авто Сервис | Auto Lavce Битола",
   description:
     "Целосна грижа за твоето возило на едно место во Битола: рачно перење, длабинско хемиско чистење на ентериер и комплетен авто сервис со компјутерска дијагностика.",
-  alternates: { canonical: "https://autolavce.mk/uslugi" },
+  alternates: { canonical: "https://www.autolavce.com/uslugi" },
 };
 
 export default function UslugiPage() {

@@ -36,7 +36,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://autolavce.mk"),
+  metadataBase: new URL("https://www.autolavce.com"),
   title: {
     default: "Автосалон Битола | Auto Lavce – Купи Автомобил Битола",
     template: "%s | Auto Lavce – Битола",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "mk_MK",
-    url: "https://autolavce.mk",
+    url: "https://www.autolavce.com",
     siteName: "Auto Lavce",
     title: "Автосалон Битола | Auto Lavce",
     description: "Auto Lavce – автосалон во Битола со широк избор на автомобили.",
@@ -60,7 +60,8 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", title: "Автосалон Битола | Auto Lavce" },
   robots: { index: true, follow: true },
-  alternates: { canonical: "https://autolavce.mk" },
+  alternates: { canonical: "https://www.autolavce.com" },
+  verification: { google: "eGCkmYlppDfYbthfQi7-EwZiTvfK0fuaktd-J30K4Bs" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

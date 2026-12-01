@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Омилени Возила – Зачувани Автомобили",
   description:
     "Твоите зачувани омилени возила во Auto Lavce Битола. Спореди ги автомобилите што ти се допаѓаат на едно место.",
-  alternates: { canonical: "https://autolavce.mk/omileni" },
+  alternates: { canonical: "https://www.autolavce.com/omileni" },
   robots: { index: false, follow: true },
 };
 

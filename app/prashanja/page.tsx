@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Често Поставувани Прашања – Auto Lavce Битола",
   description:
     "Одговори на најчестите прашања за купување автомобил, рати и лизинг, замена старо за ново, гаранција и сервис во Auto Lavce Битола.",
-  alternates: { canonical: "https://autolavce.mk/prashanja" },
+  alternates: { canonical: "https://www.autolavce.com/prashanja" },
 };
 
 const groups: FaqGroup[] = [

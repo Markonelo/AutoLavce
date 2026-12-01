@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { Car } from "@/data/cars";
 
-const BASE_URL = "https://autolavce.mk";
+const BASE_URL = "https://www.autolavce.com";
 const SITE_NAME = "Auto Lavce";
 const DEFAULT_DESCRIPTION =
   "Auto Lavce – автосалон во Битола. Купете, изнајмете или земете автомобил на лизинг. Широк избор на половни и нови автомобили со гаранција. Авто сервис и откуп на возила.";

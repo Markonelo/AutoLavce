@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Автомобили на Продажба – Битола",
   description:
     "Погледни ги сите автомобили на продажба во Auto Lavce Битола. Филтрирај по марка, гориво, цена. Половни и нови автомобили со гаранција во Македонија.",
-  alternates: { canonical: "https://autolavce.mk/avtomobili" },
+  alternates: { canonical: "https://www.autolavce.com/avtomobili" },
 };
 
 export default function CarsPage() {

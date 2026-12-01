@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: "Автосалон Битола | Auto Lavce – Купи Автомобил Битола",
   description:
     "Auto Lavce автосалон во Битола – купи, изнајми или земи автомобил на лизинг. Авто сервис, откуп и замена на возила. Половни и нови автомобили во Битола и Македонија.",
-  alternates: { canonical: "https://autolavce.mk" },
+  alternates: { canonical: "https://www.autolavce.com" },
 };
 
 export default function HomePage() {
