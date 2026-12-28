@@ -42,6 +42,28 @@ function imgs(code: string, count: number): string[] {
 export const cars: Car[] = [
   // ── Inventory synced from @auto_lavce Instagram (newest first). Сите цени „По Договор". ──
   {
+    id: "83",
+    slug: "bmw-730d-xdrive-2016",
+    title: "BMW 730d xDrive Business Class 2016",
+    make: "BMW",
+    model: "730d",
+    variant: "xDrive Business Class Автоматик",
+    year: 2016,
+    price: 0,
+    fuel: "Дизел",
+    transmission: "Автоматик",
+    bodyType: "Седан",
+    engine: "3.0d",
+    power: 265,
+    drivetrain: "xDrive 4x4",
+    engineCC: 2993,
+    images: imgs("DhfTU51iKmL", 20),
+    description: "BMW 730D 195kw 2016 година XDRIVE BUSINESS CLASS увоз од Холандија платено се до регистрација\nМОЖЕ ЗАМЕНА!\nМОЖЕ НА 95 РАТИ БЕЗ УЧЕСТВО!\nПовеќе информаци на 078-889-293",
+    features: [],
+    status: "available",
+    badge: "Ново",
+  },
+  {
     id: "82",
     slug: "audi-q5-3-0-tdi-sportback-2021",
     title: "Audi Q5 3.0 TDI Sportback Quattro S-line 2021",
@@ -61,7 +83,6 @@ export const cars: Car[] = [
     description: "AUDI Q5 3.0TDI 210kw 2021 година SPORTBACK QUATTRO SLINE увоз од Холандија платено се до регистрација\nМОЖЕ ЗАМЕНА!\nМОЖЕ НА 95 РАТИ БЕЗ УЧЕСТВО!\nПовеќе информаци на 078-889-293",
     features: [],
     status: "available",
-    badge: "Ново",
   },
   {
     id: "81",
